@@ -1,0 +1,34 @@
+# before source excerpts from main 960a490
+
+## index.html
+count '版本 2.3.1 现已发布': 1
+count '版本 2.3.1 不追求': 1
+count '>2.3.1<': 1
+count 'QFRemote-Setup-v2.3.1.exe': 1
+count 'QFRemote-v2.3.1.apk': 1
+count '免费试用期间可以登录网页版': 3
+count '试用范围为电脑端与手机端软件及网页版': 1
+count '三端登录页': 2
+count 'During the free trial, the web console is available': 0
+count 'all three platforms': 0
+count 'all three ends': 0
+ANCHOR <a class="btn btn-primary btn-big" id="dlBtn" href="https://app.qfremote.top/dl/QFRemote-Setup-v2.3.1.exe" rel="noopener" data-i18n="dl_btn">
+ANCHOR <a class="btn btn-primary btn-big" id="dlBtnA" href="https://app.qfremote.top/dl/QFRemote-v2.3.1.apk" rel="noopener" data-i18n="dl_btn_a">
+CTX lass="camp-sub" data-i18n="camp_sub">版本 2.3.1 现已发布：新增付费密钥与四档套餐，新用户可免费试用 3 天；网页控制台全新改版，登录后直接进入首页；智能客服接入智能问答，常见问题自助解答、也可转人工；新增积
+CTX ead reveal" data-i18n="camp_hl_lead">版本 2.3.1 不追求功能数量，集中力量改进四件对日常使用影响最大的事项：连接是否可靠、问题能否及时解决、运行是否流畅、远程功能是否完备。其余细项改进记录于本页更新日志，不在
+CTX 买密钥后，网页版同步免费开通，不受设备数量限制，可在任何设备的浏览器中登录使用；免费试用期间可以登录网页版，与软件端共用试用期限；赠送、活动发放、积分兑换等免费获得的密钥不开通网页版，仅可使用电脑端与手机端软件。已注册用户在升级至 2.3.1 后，同样需要购买密钥激
+CTX 发放试用密钥。试用范围为电脑端与手机端软件及网页版，试用期内功能与正式用户一致；免费试用期间可以登录网页版，与软件端共用试用期限。试用到期后，如需继续使用，请购买密钥激活；试用期间的账号数据将完整保留，购买后即可恢复使用。按天套餐自激活起计时：1 日套餐自激活起 2
+CTX 封后套餐仍按被封禁前的剩余天数继续使用。账号处于冻结、封禁或申诉状态时，用户可在三端登录页的「查询密钥」入口自助查询当前状态；如已提交申诉，同页可查看申诉进度与处理结论。任何封禁均可提交申诉，经审核认定处理有误的，将解除封禁并恢复原有权益。申诉次数上
+
+## assets/app.js
+count '版本 2.3.1 现已发布': 1
+count '版本 2.3.1 不追求': 1
+count '>2.3.1<': 0
+count 'QFRemote-Setup-v2.3.1.exe': 0
+count 'QFRemote-v2.3.1.apk': 0
+count '免费试用期间可以登录网页版': 2
+count '试用范围为电脑端与手机端软件及网页版': 1
+count '三端登录页': 2
+count 'During the free trial, the web console is available': 2
+count 'all three platforms': 3
+count 'all three ends': 1

@@ -1,0 +1,107 @@
+TAP version 13
+# Subtest: public pages no longer say the free trial can sign in to the web version
+not ok 1 - public pages no longer say the free trial can sign in to the web version
+  ---
+  duration_ms: 1.535653
+  type: 'test'
+  location: '/workspace/tests/site-structural-four.test.mjs:27:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    免费试用期间可以登录网页版
+    
+    true !== false
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: false
+  actual: true
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///workspace/tests/site-structural-four.test.mjs:29:12)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: key lookup is not claimed on every client login page
+not ok 2 - key lookup is not claimed on every client login page
+  ---
+  duration_ms: 0.27396
+  type: 'test'
+  location: '/workspace/tests/site-structural-four.test.mjs:43:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    三端登录页
+    
+    true !== false
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: false
+  actual: true
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///workspace/tests/site-structural-four.test.mjs:45:12)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: no-script fallback matches published 2.4.4 and does not show 2.3.1
+not ok 3 - no-script fallback matches published 2.4.4 and does not show 2.3.1
+  ---
+  duration_ms: 2.134031
+  type: 'test'
+  location: '/workspace/tests/version-display.test.mjs:38:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    index.html still has >2.3.1<
+    
+    true !== false
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: false
+  actual: true
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///workspace/tests/version-display.test.mjs:46:12)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: script does not fall back to 2.3.1 when product.json has no version
+not ok 4 - script does not fall back to 2.3.1 when product.json has no version
+  ---
+  duration_ms: 0.449445
+  type: 'test'
+  location: '/workspace/tests/version-display.test.mjs:76:1'
+  failureType: 'testCodeFailure'
+  error: 'fillReleaseVersion must be defined before applyLang'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    loadFill (file:///workspace/tests/version-display.test.mjs:27:10)
+    TestContext.<anonymous> (file:///workspace/tests/version-display.test.mjs:77:16)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 0
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 72.587078

@@ -1,0 +1,27 @@
+# 基线 main
+git rev-parse HEAD
+# 960a490c3c1e47582389258c5d6482aac71554d4
+
+git checkout -b candidate/site-structural-four-20261215
+
+# 现有候选 bd98f33 的 tests/version-display.test.mjs，对着未改的 main 源码
+node --test tests/version-display.test.mjs
+# exit 1，日志 before-existing-version-display.txt
+# 失败项：当前版本仍写死 2.3.1；fillReleaseVersion 不存在
+# 通过项：旧测试要求保留「免费试用期间可以登录网页版」（本候选要改掉这条）
+
+# 新验收测试，仍对着未改源码
+node --test tests/version-display.test.mjs tests/site-structural-four.test.mjs
+# exit 1，日志 before-structural-four.txt，4 项全失败
+
+node --check assets/app.js
+node --test tests/version-display.test.mjs tests/site-structural-four.test.mjs
+# exit 0，日志 after-structural-four.txt，4 项通过
+
+# 本地预览，未部署、未改生产
+python3 -m http.server 8765 --bind 127.0.0.1
+# Chrome headless --dump-dom http://127.0.0.1:8765/
+# 见 after-browser-js.txt
+
+# 推送后
+git ls-remote origin refs/heads/main refs/heads/candidate/site-structural-four-20261215
