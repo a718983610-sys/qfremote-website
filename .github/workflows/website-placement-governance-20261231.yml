@@ -1,0 +1,83 @@
+name: Website placement evidence (review only)
+on:
+  push:
+    branches: ["candidate/website-placement-governance-20261231"]
+permissions:
+  contents: read
+jobs:
+  source-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate provenance record without deploying
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import copy
+          import json
+          import re
+          import subprocess
+          import sys
+          from pathlib import Path
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+          path = 'docs/website-source-placement-20261231.json'
+          workflow = '.github/workflows/website-placement-governance-20261231.yml'
+          base = '960a490c3c1e47582389258c5d6482aac71554d4'
+          doc = json.loads(Path(path).read_text(encoding='utf-8'))
+          repo = doc['observed_repository']
+          receipts = doc['source_receipts']
+          assert repo['repository_id'] == '1431695914'
+          assert repo['public_visibility'] is True
+          assert repo['base_commit'] == base
+          assert git('cat-file', '-t', base).strip() == b'commit'
+          print('HEAD=' + git('rev-parse', 'HEAD').decode().strip())
+          print('PINNED_REPOSITORY_BASE PASS')
+          changed = set(git('diff','--name-only','-z',base,'HEAD').split(b'\0'))
+          assert changed == {path.encode(), workflow.encode(), b''}
+          print('GOVERNANCE_ONLY_PATHS 2/2')
+          assert git('diff','--exit-code',base,'HEAD','--','.',':(exclude)'+path,':(exclude)'+workflow) == b''
+          print('ORIGINAL_SITE_TREE_UNCHANGED PASS')
+          def digest(value):
+              return isinstance(value,str) and re.fullmatch('[0-9a-f]{64}',value) is not None
+          def commit(value):
+              return isinstance(value,str) and re.fullmatch('[0-9a-f]{40}',value) is not None
+          def valid_counts(r):
+              return (type(r['reported_live_count']) is int and type(r['reported_candidate_count']) is int
+                      and type(r['reported_candidate_matches']) is int and type(r['reported_count_difference']) is int
+                      and r['reported_live_count'] >= r['reported_candidate_count'] >= r['reported_candidate_matches'] >= 0
+                      and r['reported_count_difference'] == r['reported_live_count'] - r['reported_candidate_count'])
+          def identity_fields(r):
+              return [
+                  digest(r['live_manifest_sha256']),
+                  digest(r['candidate_manifest_sha256']),
+                  commit(r['candidate_commit']),
+                  digest(r['independent_identity_receipt']),
+                  digest(r['independent_publication_review_receipt']),
+              ]
+          assert valid_counts(receipts)
+          assert not any(identity_fields(receipts))
+          # Counts alone, including fabricated equality, can never satisfy source identity.
+          equality_only = copy.deepcopy(receipts)
+          equality_only['reported_candidate_count'] = equality_only['reported_live_count']
+          equality_only['reported_candidate_matches'] = equality_only['reported_live_count']
+          equality_only['reported_count_difference'] = 0
+          assert valid_counts(equality_only) and not all(identity_fields(equality_only))
+          wrong_counts = copy.deepcopy(receipts)
+          wrong_counts['reported_count_difference'] += 1
+          assert not valid_counts(wrong_counts)
+          partial = copy.deepcopy(receipts)
+          partial['candidate_commit'] = '1' * 40
+          assert not all(identity_fields(partial))
+          print('EVIDENCE_BOUNDARY_SELFTEST 4/4')
+          print('REPORTED_AGGREGATE_ARITHMETIC PASS (not independent file identity)')
+          print(f"INDEPENDENT_IDENTITY_FIELDS_PRESENT {sum(identity_fields(receipts))}/5")
+          assert doc['disposition']['production'].startswith('Not approved.')
+          assert doc['disposition']['formal_acceptance'] == '0/8'
+          print('CANONICAL_SOURCE_EVIDENCE HOLD')
+          print('NO_PRODUCTION_AUTHORIZATION; no source ingress, no website build, no endpoint, no deploy')
+          sys.exit(2)
+          PY
