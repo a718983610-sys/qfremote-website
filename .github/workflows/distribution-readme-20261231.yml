@@ -1,0 +1,42 @@
+name: Distribution README evidence
+on:
+  push:
+    branches: ["candidate/distribution-readme-20261231"]
+permissions:
+  contents: read
+jobs:
+  docs-only:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check README only (no site build or release)
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import subprocess
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+          base = '960a490c3c1e47582389258c5d6482aac71554d4'
+          path = '.github/workflows/distribution-readme-20261231.yml'
+          changed = git('diff', '--no-renames', '--name-only', '-z', base, 'HEAD').split(b'\0')
+          assert set(changed) == {b'README.md', path.encode(), b''}
+          print('HEAD=' + git('rev-parse', 'HEAD').decode().strip())
+          print('CHANGED_PATHS_EXACT 2/2')
+          def blob(ref, name):
+              return git('show', f'{ref}:{name}').decode()
+          old, new = blob(base, 'README.md'), blob('HEAD', 'README.md')
+          required = ('据父线核对', '当前正式分发渠道为东京官网', '公开正式版为 2.4.4', '3.0 尚无公开下载', 'GitHub Releases 不是当前正式分发渠道', '均不能单独证明签名、批准或上线')
+          for label, source in [('BASE', old), ('CURRENT', new)]:
+              count = sum(x in source for x in required)
+              print(f'{label}_DISTRIBUTION_CONTRACT {count}/{len(required)}')
+              assert count == (0 if label == 'BASE' else len(required))
+          assert '新安装包传到 `qfremote-app` 仓库的 Releases' not in new
+          assert git('rev-parse', 'HEAD:README.md').strip() == b'863205ba6c72d6d718ffd1f9e6b1497174a848e0'
+          print('README_BLOB_IDENTITY PASS')
+          assert git('diff', '--exit-code', base, 'HEAD', '--', '.', ':(exclude)README.md', f':(exclude){path}') == b''
+          print('ALL_OTHER_TREE_ENTRIES_UNCHANGED PASS')
+          print('STATIC_ONLY no website build, no public endpoint, no deploy, no release')
+          PY
