@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "classification": "non-operational review record; not an authoritative site manifest or release permit",
+  "observed_repository": {
+    "repository": "qfremote-website",
+    "repository_id": "1431695914",
+    "public_visibility": true,
+    "default_branch": "main",
+    "base_commit": "960a490c3c1e47582389258c5d6482aac71554d4",
+    "official_ref_search_matches": 0,
+    "website_next_ref_search_matches": 0
+  },
+  "source_receipts": {
+    "basis": "reported aggregate, not independently reconciled",
+    "reported_live_count": 87,
+    "reported_candidate_count": 71,
+    "reported_candidate_matches": 71,
+    "reported_count_difference": 16,
+    "live_manifest_sha256": null,
+    "candidate_manifest_sha256": null,
+    "candidate_commit": null,
+    "independent_identity_receipt": null,
+    "independent_publication_review_receipt": null
+  },
+  "disposition": {
+    "placement_proposal": "Independent website repository: separate review-only source candidate following publication-scope review; no authority to publish.",
+    "current_site": "Preserve existing live state.",
+    "unreconciled_items": "HOLD; preserve originals pending item-level independent reconciliation. Counts are not proof of identities, exclusions or authorization to remove any item.",
+    "public_repository": "No unreviewed live snapshot, sensitive content, configuration or user data may enter this public repository.",
+    "source_handoff": "Require exact immutable source identities, independent review of complete manifests and disclosure scope before selection of approved publication material.",
+    "production": "Not approved. No main replacement, deployment or release.",
+    "formal_acceptance": "0/8"
+  }
+}
