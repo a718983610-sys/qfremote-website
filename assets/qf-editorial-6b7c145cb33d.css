@@ -1,0 +1,94 @@
+/* QFRemote · 官网版式，仅作用于静态展示。保留原图标、内容、链接及业务逻辑。 */
+:root {
+  --paper:#fff; --ink:#171717; --quiet:#555; --hair:#cecece; --pale:#f5f5f5;
+  --pro-ink:#654910; --pro-paper:#f8f4e9; --pro-edge:#937127;
+  --measure:72ch; --site-max:1160px; --site-gutter:clamp(18px,4.4vw,72px);
+  --bg:var(--paper); --fg:var(--ink); --muted:var(--quiet); --line:var(--hair);
+}
+@media (prefers-color-scheme:dark) {
+ :root {--paper:#101010;--ink:#f3f3f3;--quiet:#b8b8b8;--hair:#414141;--pale:#202020;
+ --pro-ink:#e7c782;--pro-paper:#232016;--pro-edge:#9e8145}
+}
+html,body {background:var(--paper);color:var(--ink)}
+body {font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+body::selection,body ::selection {background:var(--ink);color:var(--paper)}
+body :is(.site-head,.qf-channels-head) {background:var(--paper);border-block-end:1px solid var(--hair);
+ box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+body :is(.qf-bar .nav-wrap,.qf-channels-head,.wrap,main.q-inner,.qf-channels-head ~ main,.qf-channels-foot) {
+ max-width:var(--site-max);width:calc(100% - 2 * var(--site-gutter));margin-inline:auto;box-sizing:border-box
+}
+body :is(.qf-channels-head,.qf-channels-foot) {padding-inline:0}
+body .brand img {width:36px;height:36px;object-fit:contain;flex:none;border:0;box-shadow:none}
+body :is(a,button,summary):focus-visible {outline:2px dashed currentColor;outline-offset:4px}
+body main h1,body.home .hm-pitch h1,body main.q-inner h1 {font-size:56px;line-height:1.12;
+ font-weight:760;letter-spacing:-.045em;margin-block-end:.35em;text-wrap:balance;color:var(--ink)}
+body main h2 {letter-spacing:-.025em;text-wrap:balance}
+body main p {text-wrap:pretty}
+body .hm-intro {padding-block:clamp(36px,6vw,82px);align-items:start}
+body.home .hm-intro {grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:clamp(30px,6vw,100px)}
+body .hm-gallery,body .hm-scene {min-height:0;height:auto;aspect-ratio:auto}
+body :is(.hm-section,.q-unit) {padding-block:clamp(34px,5.5vw,76px)}
+body .q-intro {padding-block:clamp(36px,6vw,80px) clamp(22px,3vw,42px)}
+body :is(.hm-band,.q-panel,.q-inset,.q-inline) {background:var(--paper);color:var(--ink);box-shadow:none}
+body .hm-band {border-radius:0;border-block:1px solid var(--hair);padding-inline:0}
+body .qf-text-panel {min-height:0!important;height:auto!important;border:0;border-block-start:1px solid var(--ink);
+ border-radius:0;background:var(--paper);color:var(--ink);padding:clamp(14px,1.8vw,26px) 0 0;align-self:start}
+body .qf-panel-kicker,body .q-kicker,body .hm-label,body .eyebrow {font-size:.8125rem;
+ line-height:1.45;font-weight:650;letter-spacing:.06em;color:var(--quiet)}
+body .qf-text-panel h3 {font-size:clamp(20px,2vw,27px);letter-spacing:-.018em;line-height:1.35}
+body .qf-text-panel ul {counter-reset:row;gap:0}
+body .qf-text-panel li {counter-increment:row;border-block-start:1px solid var(--hair);
+ font-variant-numeric:tabular-nums;padding-block:9px;padding-inline:2.25em 0}
+body .qf-text-panel li::before {content:counter(row,decimal-leading-zero);font:600 .75rem/1.6 system-ui;
+ color:var(--quiet);inset-inline-start:0;top:.82rem;letter-spacing:.05em}
+body .qf-panel-note {background:transparent;padding-top:.75em;border-block-start:1px solid var(--hair);color:var(--quiet)}
+body main :is(.hm-cases,.hm-platform,.q-ordered) svg {color:var(--quiet);background:none;box-shadow:none;border:0}
+body :is(.qf-badge,.qf-current-word) {font-family:inherit;font-size:.75rem;line-height:1.65;font-weight:700;
+ border:1px solid currentColor;letter-spacing:.045em;border-radius:.25em;box-shadow:none}
+body .qf-badge-normal {color:var(--ink);background:var(--paper)}
+body :is(.qf-badge-pro,.qfp-brand-word,.qfp-metal,.qfp-metal-full) {background:var(--pro-paper);
+ color:var(--pro-ink);-webkit-text-fill-color:currentColor;text-shadow:none}
+body .qf-badge-pro {border-color:var(--pro-edge)}
+body .qf-price-tabs {gap:3px clamp(8px,2vw,28px);border-block-end:1px solid var(--hair)}
+body .qf-price-tab {display:inline-flex;gap:.36em;align-items:center;min-block-size:44px;
+ color:var(--quiet);box-shadow:none;font-variant-numeric:tabular-nums}
+body .qf-price-tab[aria-current="true"] {box-shadow:inset 0 -3px 0 var(--ink);font-weight:800;color:var(--ink)}
+body .qf-price-tab .qf-current-word {padding-inline:.38em;margin-inline:0}
+body .qf-price-group,body .qf-unavailable-group {border-radius:.5rem;border:1px solid var(--hair);box-shadow:none}
+body :is(.qf-unavailable,.qf-unavailable-cell,.qf-unavailable-group) {
+ border-style:dashed;border-color:var(--quiet);background:var(--pale);color:var(--ink)}
+body .qf-unavail-mark,body .qf-unavail-inline {color:var(--quiet);font-weight:680}
+body :is(.qf-alt-action,.q-action,.qfp-compare a) {text-underline-offset:.18em}
+body :is(.qfp-compare,.qf-channels-head ~ main table) {
+ width:100%;max-width:100%;border-spacing:0;table-layout:fixed;font-variant-numeric:tabular-nums;
+ color:var(--ink);background:var(--paper)}
+body :is(.qfp-compare,.qf-channels-head ~ main table) :is(th,td) {
+ padding:clamp(7px,1vw,13px);vertical-align:top;overflow-wrap:anywhere;line-height:1.55;text-align:start;
+ background:var(--paper);border-block-end:1px solid var(--hair);color:var(--ink)}
+body :is(.qfp-compare,.qf-channels-head ~ main table) thead th {font-weight:720;background:var(--pale)}
+body .qf-channels-head ~ main {padding-inline:0}
+body .qf-channels-head ~ main .card {border:0;border-top:1px solid var(--ink);background:transparent;
+ border-radius:0;box-shadow:none;padding-inline:0;color:var(--ink)}
+body .qf-channels-head ~ main .card.pro {border-color:var(--pro-edge)}
+body main .log-entry {box-shadow:none;border:0;border-top:1px solid var(--hair);border-radius:0;
+ padding:clamp(15px,2vw,28px) 0;background:var(--paper)}
+@media(max-width:820px) {
+ body.home .hm-intro {grid-template-columns:minmax(0,1fr);gap:24px}
+ body .qf-channels-head nav a,body .footer-group a {min-block-size:40px;display:inline-flex;align-items:center}
+}
+@media(max-width:767px) {
+ body main h1,body.home .hm-pitch h1,body main.q-inner h1 {font-size:32px;line-height:1.2;letter-spacing:-.035em}
+ body main h2 {font-size:clamp(23px,4.5vw,29px)}
+ body .qf-price-tabs {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px}
+ body .qf-price-tab {flex-wrap:wrap;line-height:1.45;font-size:.9rem}
+ body .qf-channels-head {gap:8px;padding-top:12px}
+ body .qf-channels-head nav {row-gap:0;column-gap:14px}
+ body :is(.qfp-compare,.qf-channels-head ~ main table) :is(th,td) {font-size:.875rem}
+ body .qfp-compare :is(th,td):first-child {width:22%}
+ body :is(.hm-band,.q-unit,.hm-section) {padding-block:32px}
+}
+@media(forced-colors:active) {
+ body .qf-price-tab[aria-current="true"] {box-shadow:none;border-bottom:3px solid CanvasText}
+ body .qf-badge,body .qf-current-word {border:1px solid CanvasText}
+ body :is(a,button,summary):focus-visible {outline:2px dashed Highlight}
+}

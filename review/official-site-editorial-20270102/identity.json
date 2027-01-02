@@ -1,0 +1,92 @@
+{
+  "scope": "anonymously retrieved public HTML, not Tokyo filesystem identity",
+  "pages": {
+    "3.0/index.html": {
+      "before": "b2f61b8d9bc2ac784cf216667cbb84863f1690e3b21030a782ac6b1df846c7bc",
+      "after": "fb40040a5a0091532c06e8ba7f1faaf8e9f113c61810c171c56ab0f72b6114eb",
+      "links_unchanged": 39,
+      "original_header_mark": true,
+      "main_image_elements": 0,
+      "scripts_unchanged": true
+    },
+    "changelog/index.html": {
+      "before": "354d25dd30eb871be071c074e0d8aa30663460583fee380cf0b5444346a9cd51",
+      "after": "beed2c4884e2514b48d0cb278b08cbd1ee1aff1fc986f0bc714b8e10608118c2",
+      "links_unchanged": 35,
+      "original_header_mark": true,
+      "main_image_elements": 0,
+      "scripts_unchanged": true
+    },
+    "channels/index.html": {
+      "before": "ce8ceb8321d9d48d220b05c60fe9a3d29c46b1af83c32e0b6606d1103c9d75b1",
+      "after": "e2b61eeb6aca6471f5fd4947f6cfcfbc51af42b7b2dd91bf1b549aa0e96bac8a",
+      "links_unchanged": 12,
+      "original_header_mark": true,
+      "main_image_elements": 0,
+      "scripts_unchanged": true
+    },
+    "download/index.html": {
+      "before": "2969c44ad6be47a1aad31d5d04fa9defc2842cc6f5903005143f19836ce6b766",
+      "after": "d6caf2f59daa3986e21187d52a4b67d98bcc0a936c34ae1be402bfd785f674b9",
+      "links_unchanged": 47,
+      "original_header_mark": true,
+      "main_image_elements": 0,
+      "scripts_unchanged": true
+    },
+    "features/index.html": {
+      "before": "e7e2d3988e047d06e82746f4c642929dd9c7d70fe439a6f74947dbf66bfc6e83",
+      "after": "f74bf939016943dcef29047949bed4ec783df630b5563553eea94efb9877dec4",
+      "links_unchanged": 51,
+      "original_header_mark": true,
+      "main_image_elements": 0,
+      "scripts_unchanged": true
+    },
+    "help/index.html": {
+      "before": "0dab011ce9620b9ff6e1d694ba744d43e8671d450952e3a28bd652d1b60c6b80",
+      "after": "4f5402579adc67e2bd6feda6862a031e2cd8cbcea02abdd7c1bb587cb06ac0ea",
+      "links_unchanged": 49,
+      "original_header_mark": true,
+      "main_image_elements": 0,
+      "scripts_unchanged": true
+    },
+    "index.html": {
+      "before": "fcf98f63f74f878e5373a54541200611fad2255dcbb87db1ff68651ac11d1f5c",
+      "after": "10f1e8861291f6ca6f4724645f26935fbded6ff8dee2328e3c1d1dc3703adbe4",
+      "links_unchanged": 69,
+      "original_header_mark": true,
+      "main_image_elements": 0,
+      "scripts_unchanged": true
+    },
+    "pricing/index.html": {
+      "before": "6e46ced065f0ebe16fca0e9ccc7d0bef86d5dcba9fb25ddb72adc7bb41824d4f",
+      "after": "62959eaa076dc5e1e2e63684c71299356fc94b7861716722fe57eb3ab0cc46dc",
+      "links_unchanged": 45,
+      "original_header_mark": true,
+      "main_image_elements": 0,
+      "scripts_unchanged": true
+    }
+  },
+  "stylesheet": {
+    "assets/qf-editorial-6b7c145cb33d.css": "6b7c145cb33d44f4f024826989b7a368c81086fbdc5d3e197b708f0b5f949a67"
+  },
+  "public_styles_and_brand": {
+    "/assets/subpage-layout-2cf0b5ed90bb.css": "2cf0b5ed90bb2d04887b1d4402e8b039e968e0c07bf8aafc2761d9974b33afd8",
+    "/assets/home-readable-f72cbca6a2e4.css": "f72cbca6a2e4fe6b11ca0241b1225f9076ce55af05e451a3d783f6971958be40",
+    "/assets/qfremote-brand.png?v=300-20261213-6": "eb669c50ef07c2a909bd6b0a83ceb49a4b462b34e47f540b45ffdf67f2749cab",
+    "/assets/subpages-0eccb4e5c3.css": "0eccb4e5c3a6d0aa01a950133e86b211c535e5125e9eec4061d37211144ef292",
+    "/assets/workflow-tabs.css?v=300-20261214-tabs15": "eb2371c004ba2746446149eb28794106920269b63e6181eac2bb2c343a370438",
+    "/assets/continuity-f2029944f2.css": "f2029944f21355ef4117d162fca575055c3a5962010e7718f0b35832e7007fa9",
+    "/assets/mobile-layout-26e2824d1164.css": "26e2824d1164eb974a03291a6509e3839f5b9a047c9224ae547ce25bd0a45fb0",
+    "/assets/pro-membership-word-38328de942a0.css": "38328de942a05dbdc4b483f474a448f5a807d333ea76477514b9b6f11984493d",
+    "/assets/pro-membership-88ea3c075a64.css": "88ea3c075a64fafcb07e37e01169e0113af838c90a75c8175be8faaa24ce164d",
+    "/assets/plan-accessible-f27dd4f6208b.css": "f27dd4f6208bdcf2548252145a0946ecfadea5eeb76ead27c27465e88f920c03",
+    "/assets/site.css?v=300-20261215-inventory4": "7a627d9df92c1529ef54ef0b4cce2762d112addab00bfe7957383a3f9fcedcf4",
+    "/assets/pro-metal-title-4d5b4c7ac08d.css": "4d5b4c7ac08dee2a76dd12d937ee9be2b12d6a8d65cf9cc8639dd48fc09ec6a7",
+    "/assets/help.css?v=300-20261214-help11": "a4663c25146fe0629448018555712057925998da0988cc2a1a08d42f2b3514d9",
+    "/assets/download-checksum.css?v=300-20261214-download12": "a9a3523ac23e66ae487a4a6d3a51a0d919035b65753fbfca77942b845d9c68ff",
+    "/assets/changelog-filter.css?v=1": "bd7f95b89bbbaafc6dece37620d108ecac2acd31e0fb8156303d0f02d8953121",
+    "/assets/noimage-20270102.css?v=20270102-1": "9c8d3e7dac2cdf36134a3f5ad084113201c55cc98b8fa477a2579f30645e657d",
+    "/assets/homepage-dual-actions-66d97b5d950e.css": "66d97b5d950e19056d90b413b9235068a68a0c03241a942b55dbf880047ac283",
+    "/assets/home-0715f62628.css": "0715f62628c4d68f9dd5b7afd977bd0e432ef66b0267e5e4a18c4e7022522481"
+  }
+}
