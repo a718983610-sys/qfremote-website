@@ -1,0 +1,24 @@
+--- a/index.html
++++ b/index.html
+@@ -2,5 +2,6 @@
+ 
+ <html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="使用 Windows、Android 或已开通远控的网页版连接获授权的电脑。在同一窗口切换远程桌面、文件与终端，也可按需向好友共享设备。" name="description"/><title>QFRemote 远程控制软件 | 远程桌面、文件传输与好友协助</title><link href="https://qfremote.top/" rel="canonical"/><link href="/assets/favicon.ico?v=300-20261213-6" rel="icon"/><link href="/assets/favicon-32x32.png?v=300-20261213-6" rel="icon" sizes="32x32" type="image/png"/><link href="/assets/favicon-16x16.png?v=300-20261213-6" rel="icon" sizes="16x16" type="image/png"/><link href="/assets/site.css?v=300-20261215-inventory4" rel="stylesheet"/><link href="/assets/workflow-tabs.css?v=300-20261214-tabs15" rel="stylesheet"/><link rel="stylesheet" href="/assets/home-0715f62628.css"/><link rel="stylesheet" href="/assets/continuity-f2029944f2.css"><link rel="stylesheet" href="/assets/mobile-layout-26e2824d1164.css"/><link href="/assets/homepage-dual-actions-66d97b5d950e.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/pro-membership-88ea3c075a64.css"><link rel="stylesheet" href="/assets/pro-metal-title-4d5b4c7ac08d.css"><link rel="stylesheet" href="/assets/pro-membership-word-38328de942a0.css"><link rel="stylesheet" href="/assets/home-readable-f72cbca6a2e4.css"><link rel="stylesheet" href="/assets/plan-accessible-f27dd4f6208b.css"><link href="/assets/noimage-20270102.css?v=20270102-1" rel="stylesheet"/><link rel="stylesheet" href="/assets/qf-editorial-6b7c145cb33d.css">
+-<link rel="stylesheet" href="/assets/mobile-fix-20270102.css?v=20270102-1"></head><body data-mode="static" class="home"><a class="skip" href="#main">跳至主要内容</a><header class="site-head qf-bar">
++<link rel="stylesheet" href="/assets/mobile-fix-20270102.css?v=20270102-1">
++<link rel="stylesheet" href="/assets/qf-founder-spread-186d96aa14b3.css"></head><body data-mode="static" class="home"><a class="skip" href="#main">跳至主要内容</a><header class="site-head qf-bar">
+  <div class="nav-wrap"><div class="qf-mark"><a class="brand" href="/" aria-label="QFRemote 首页"><img alt="QFRemote 商标" height="36" src="/assets/qfremote-brand.png?v=300-20261213-6" width="36" style="border-radius:9px"><span>QFRemote</span></a></div>
+   <nav aria-label="主导航" class="nav"><a href="/" data-nav="home" aria-current="page">首页</a><a href="/features/" data-nav="features">产品功能</a><a href="/pricing/" data-nav="pricing">价格与权益</a><a href="/download/" data-nav="download">下载</a><a href="/3.0/" data-nav="preview30">3.0 预告</a><a href="/channels/" data-nav="channels">通道对比</a><a href="/help/" data-nav="help">帮助</a></nav>
+@@ -12,5 +13,5 @@
+ </header>
+ <main id="main" tabindex="-1">
+-<section aria-labelledby="home-title" class="wrap hm-intro">
++<section aria-labelledby="home-title" class="wrap hm-intro qf-founder-spread">
+  <div class="hm-pitch">
+   <h1 id="home-title">电脑不在身边，<br/>工作也能继续。</h1>
+@@ -21,5 +22,5 @@
+   <a data-home-announcement class="hm-news" href="/3.0/#preview-core"><strong>3.0 预告</strong><span>换用 QFCore 自研内核</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+  </div>
+-<figure class="qf-home-hero-img" style="margin:24px 0"><img src="/assets/home-promo-user-20261225.jpg" alt="QFRemote 电脑与手机远程控制" style="width:100%;height:auto;border-radius:16px;border:1px solid #e3e3e6;display:block" loading="eager"/></figure>
++<figure class="qf-home-hero-img"><img src="/assets/home-promo-user-20261225.jpg" alt="QFRemote 电脑与手机远程控制" width="1290" height="726" loading="eager" decoding="async"/></figure>
+  <div class="hm-gallery" data-tabs="workflows" aria-describedby="home-demo-caption">
+  <noscript><p class="noscript">未启用 JavaScript。以下展开全部使用场景说明，下载与帮助入口仍可使用。</p></noscript>

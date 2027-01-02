@@ -1,0 +1,16 @@
+name: Static homepage photograph viewport check
+on:
+  push:
+    branches: ['candidate/home-founder-spread-20270102']
+permissions:
+  contents: read
+jobs:
+  layout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check offline light and dark at six exact viewport widths
+        run: python3 review/home-founder-spread-20270102/viewport_test.py

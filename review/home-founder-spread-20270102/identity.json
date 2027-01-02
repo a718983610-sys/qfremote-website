@@ -1,0 +1,35 @@
+{
+  "baseline": "https://qfremote.top/",
+  "htmlBeforeSha256": "c74ff254b81c8bbaa25246829e0172ecfdee5fa3c0b4deacf36cf1852848e052",
+  "htmlAfterSha256": "fbb71e08a3135129a9642c5da835e6f0488c08f0029e444d66c108727a135ec9",
+  "addCss": "assets/qf-founder-spread-186d96aa14b3.css",
+  "cssSha256": "186d96aa14b3335b1e1a85abcc041a1c419a0c757aa85d33b4ae4e040ff36d2d",
+  "photo": {
+    "path": "/assets/home-promo-user-20261225.jpg",
+    "sha256": "8b6de4b30007492102e627ceec83263c1e2340d98182cf304e26bb21d5f27289",
+    "width": 1290,
+    "height": 726,
+    "bytes": 89413
+  },
+  "linksIdenticalInOrder": 69,
+  "scriptElementsIdenticalInOrder": 2,
+  "brandMarksIdenticalInOrder": 2,
+  "bodyTextAndIdsUnchanged": true,
+  "publicStyleAssets": {
+    "/assets/site.css?v=300-20261215-inventory4": "7a627d9df92c1529ef54ef0b4cce2762d112addab00bfe7957383a3f9fcedcf4",
+    "/assets/workflow-tabs.css?v=300-20261214-tabs15": "eb2371c004ba2746446149eb28794106920269b63e6181eac2bb2c343a370438",
+    "/assets/home-0715f62628.css": "0715f62628c4d68f9dd5b7afd977bd0e432ef66b0267e5e4a18c4e7022522481",
+    "/assets/continuity-f2029944f2.css": "f2029944f21355ef4117d162fca575055c3a5962010e7718f0b35832e7007fa9",
+    "/assets/mobile-layout-26e2824d1164.css": "26e2824d1164eb974a03291a6509e3839f5b9a047c9224ae547ce25bd0a45fb0",
+    "/assets/homepage-dual-actions-66d97b5d950e.css": "66d97b5d950e19056d90b413b9235068a68a0c03241a942b55dbf880047ac283",
+    "/assets/pro-membership-88ea3c075a64.css": "88ea3c075a64fafcb07e37e01169e0113af838c90a75c8175be8faaa24ce164d",
+    "/assets/pro-metal-title-4d5b4c7ac08d.css": "4d5b4c7ac08dee2a76dd12d937ee9be2b12d6a8d65cf9cc8639dd48fc09ec6a7",
+    "/assets/pro-membership-word-38328de942a0.css": "38328de942a05dbdc4b483f474a448f5a807d333ea76477514b9b6f11984493d",
+    "/assets/home-readable-f72cbca6a2e4.css": "f72cbca6a2e4fe6b11ca0241b1225f9076ce55af05e451a3d783f6971958be40",
+    "/assets/plan-accessible-f27dd4f6208b.css": "f27dd4f6208bdcf2548252145a0946ecfadea5eeb76ead27c27465e88f920c03",
+    "/assets/noimage-20270102.css?v=20270102-1": "9c8d3e7dac2cdf36134a3f5ad084113201c55cc98b8fa477a2579f30645e657d",
+    "/assets/qf-editorial-6b7c145cb33d.css": "6b7c145cb33d44f4f024826989b7a368c81086fbdc5d3e197b708f0b5f949a67",
+    "/assets/mobile-fix-20270102.css?v=20270102-1": "9620f8df1ab101bfe8093afd57485d017ef74cf920b07d4d05373bcadc82bc2c"
+  },
+  "packageScope": "Static homepage only. No business requests, deployed assets or scripts changed."
+}

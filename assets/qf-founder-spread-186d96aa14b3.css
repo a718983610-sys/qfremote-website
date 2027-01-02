@@ -1,0 +1,30 @@
+/* QFRemote | Founder photograph. Scoped to this one homepage hero. */
+body.home .hm-intro.qf-founder-spread {
+  grid-template-columns:minmax(0,1fr);
+  grid-template-areas:"pitch" "photo" "guide" "news";
+  gap:clamp(20px,4.2vw,38px);
+}
+body.home .qf-founder-spread > .hm-pitch {grid-area:pitch;}
+body.home .qf-founder-spread > .qf-home-hero-img {
+  grid-area:photo; align-self:center; justify-self:stretch;
+  min-width:0; max-width:100%; margin:0; padding:0;
+  border:0; border-radius:0; box-shadow:none;
+}
+body.home .qf-founder-spread > .qf-home-hero-img img {
+  display:block; width:100%; max-width:100%; height:auto;
+  aspect-ratio:1290 / 726; object-fit:contain; object-position:center;
+  border:0; border-radius:0; box-shadow:none; filter:grayscale(1);
+}
+body.home .qf-founder-spread > .hm-gallery {
+  grid-area:guide; padding-block-start:clamp(18px,2.2vw,34px);
+  border-block-start:1px solid var(--hair,#cecece);
+}
+body.home .qf-founder-spread > .hm-mobile-news {grid-area:news;}
+@media (min-width:1021px) {
+  body.home .hm-intro.qf-founder-spread {
+    grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);
+    grid-template-areas:"pitch photo" "guide guide";
+    align-items:center; column-gap:clamp(30px,4vw,64px);
+    row-gap:clamp(28px,3.5vw,52px);
+  }
+}
